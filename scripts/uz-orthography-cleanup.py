@@ -13,6 +13,8 @@ import re
 import sys
 from pathlib import Path
 
+import utils.transport
+import utils.session
 OKINA = "ʻ"
 HAMZA = "ʼ"
 LDQUO = "“"
